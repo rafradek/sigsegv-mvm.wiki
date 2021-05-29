@@ -30,7 +30,7 @@ mkdir ~/hlserver
 cd ~/hlserver
 steamcmd +login anonymous +force_install_dir ./hlserver +app_update 232250 +quit
 ```
-You can browse server files in windows explorer with this wsl command:
+You can browse server files in windows explorer with this Ubuntu command:
 ```
 explorer.exe ~/hlserver/hlserver
 ```
@@ -38,16 +38,21 @@ Unpack all sigsegv archive contents into tf directory
 
 If you have an existing windows server installation you can copy server files here. Do note that you would need to install a linux version of sourcemod and mm: source.
 
-Create a server starting file:
+Create a server starting file in Ubuntu shell:
 ```
 echo "#!/bin/sh" > ~/startserver.sh
 echo "~/hlserver/hlserver/srcds_run -console -game tf -ip 0.0.0.0 +sv_pure 1 +randommap +maxplayers 24" >> ~/startserver.sh
 chmod u+x ~/startserver.sh
 ```
-Run server:
+Run server in Ubuntu shell:
 ```
 ~/startserver.sh
 ```
+Or, to run a server from windows CMD / PowerShell:
+```
+wsl ~/startserver.sh
+```
+
 You should check your linux server IP with a command executed in PowerShell. IP will change with every system reset:
 ```
 wsl hostname -I
