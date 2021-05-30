@@ -57,7 +57,7 @@ You should check your linux server IP with a command executed in PowerShell. IP 
 wsl hostname -I
 ```
 
-You can make the server autostart by adding a scheduled task in Task Scheduler, running wsl as a program with ~/startserver.sh as an argument. Add on system startup condition. Select run whether user is logged on or not to hide the server console
+You can make the server autostart by adding a scheduled task in Task Scheduler, on login condition, running wsl as a program with ~/startserver.sh as an argument.
 
 # Make server accessible from the Internet and the local network
 Download a program named [sudppipe](http://aluigi.altervista.org/mytoolz/sudppipe.zip) (The browser may mark this file as unsafe so you might have to right click and select Save link As)
