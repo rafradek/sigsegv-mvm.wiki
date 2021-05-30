@@ -73,4 +73,4 @@ SET ip=%%F
 )
 %~dp0/sudppipe.exe -q -b 0.0.0.0 %ip% %port% %port%
 ```
-Run the bat file. If you wish to get rid of the console window, add a run on system startup scheduled task, launching this script file as a program, with run whether user is logged on or not option.
+Run the bat file. If you wish to get rid of the console window, add a run on system startup scheduled task, with run whether user is logged on or not option, launching this script file as a program.
