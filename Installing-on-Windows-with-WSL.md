@@ -71,7 +71,6 @@ SET port=27015
 FOR /F "tokens=* USEBACKQ" %%F IN (`wsl hostname -I`) DO (
 SET ip=%%F
 )
-ECHO %ip%
 %~dp0/sudppipe.exe -q -b 0.0.0.0 %ip% %port% %port%
 ```
 Run the bat file. If you wish to get rid of the console window, add a run on system startup scheduled task, launching this script file as a program, with run whether user is logged on or not option.
