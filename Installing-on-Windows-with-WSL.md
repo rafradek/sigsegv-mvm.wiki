@@ -1,5 +1,4 @@
 # Installing Sigsegv extension on Windows with WSL
-**Warning!** TF2 Servers run via WSL can only be accessed by the local Windows machine. If you want the server to be accessible from the internet, use virtualization software instead (such as VirtualBox)
 
 Based on guides: 
 https://docs.microsoft.com/en-us/windows/wsl/install-win10
@@ -57,3 +56,22 @@ You should check your linux server IP with a command executed in PowerShell. IP 
 ```
 wsl hostname -I
 ```
+
+You can make the server autostart by adding a scheduled task in Task Scheduler, running wsl as a program with ~/startserver.sh as an argument. Add on system startup condition. Select run whether user is logged on or not to hide the server console
+
+# Make server accessible from Internet and local network
+Download a program named [sudppipe](http://aluigi.altervista.org/mytoolz/sudppipe.zip) (The browser may mark this file as unsafe so you might have to right click and select Save link As)
+
+Unpack the downloaded archive, then create tf2portpipe.bat file in the unpacked directory alongside sudppipe.exe. Replace port value with your own server port. The port should not be in use by any other program (TF2 client often binds to port 27015).
+```
+@ECHO off
+
+SET port=27015
+
+FOR /F "tokens=* USEBACKQ" %%F IN (`wsl hostname -I`) DO (
+SET ip=%%F
+)
+ECHO %ip%
+%~dp0/sudppipe.exe -q -b 0.0.0.0 %ip% %port% %port%
+```
+Run the bat file. If you wish to get rid of the console window, add a run on system startup scheduled task, launching this script file as a program, with run whether user is logged on or not option.
