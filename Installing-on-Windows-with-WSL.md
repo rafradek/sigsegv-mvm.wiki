@@ -40,7 +40,7 @@ If you have an existing windows server installation you can copy server files he
 Create a server starting file in Ubuntu shell:
 ```
 echo "#!/bin/sh" > ~/startserver.sh
-echo "~/hlserver/hlserver/srcds_run -console -game tf -ip 0.0.0.0 +sv_pure 1 +randommap +maxplayers 24" >> ~/startserver.sh
+echo "~/hlserver/hlserver/srcds_run -console -game tf -ip 0.0.0.0 +sv_pure 1 +randommap +maxplayers 32" >> ~/startserver.sh
 chmod u+x ~/startserver.sh
 ```
 Run server in Ubuntu shell:
