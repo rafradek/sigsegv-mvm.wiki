@@ -21,8 +21,6 @@ sudo dpkg --add-architecture i386
 sudo apt-get update
 sudo apt install lib32z1 libncurses5:i386 libbz2-1.0:i386 lib32gcc1 lib32stdc++6 libtinfo5:i386 libcurl3-gnutls:i386
 ```
-You will be asked to accept a license, press tab to move to the ok button, then enter to accept it
-
 This will install and update server in ~/hlserver/hlserver:
 ```
 mkdir ~/hlserver
