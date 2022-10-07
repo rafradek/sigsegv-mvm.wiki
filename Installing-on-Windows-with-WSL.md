@@ -58,6 +58,8 @@ You should check your linux server IP with a command executed in PowerShell. You
 wsl hostname -I
 ```
 
+The section below tells how to connect to the server using your LAN or public IP if available
+
 You can make the server autostart by adding a scheduled task in Task Scheduler, on login condition, running wsl as a program with ~/startserver.sh as an argument.
 
 # Make server accessible from the Internet and the local network
