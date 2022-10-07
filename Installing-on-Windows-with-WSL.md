@@ -53,7 +53,7 @@ Or, to run a server from windows CMD / PowerShell:
 wsl ~/startserver.sh
 ```
 
-You should check your linux server IP with a command executed in PowerShell. IP will change with every system reset:
+You should check your linux server IP with a command executed in PowerShell. You can use this IP to connect to your server from this Windows PC. IP will change with every system reset:
 ```
 wsl hostname -I
 ```
