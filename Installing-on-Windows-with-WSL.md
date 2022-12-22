@@ -6,15 +6,13 @@ https://wiki.teamfortress.com/wiki/Linux_dedicated_server
 
 Open PowerShell as administrator, then execute those commands
 ```
-dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
-dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+echo [wsl2] memory=2GB > $env:USERPROFILE/.wslconfig
+wsl --install -d ubuntu
 ```
 Now restart your PC. After that, execute another PowerShell command 
 ```
 wsl --set-default-version  2
-echo [wsl2] memory=2GB > $env:USERPROFILE/.wslconfig
 ```
-Open Microsoft Store and install Ubuntu.
 Launch Ubuntu from start menu. Fill in username and password info when asked. Install required packages by entering those commands into the window:
 ```
 sudo dpkg --add-architecture i386
