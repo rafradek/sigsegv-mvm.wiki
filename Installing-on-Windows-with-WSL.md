@@ -1,8 +1,9 @@
 # Installing Sigsegv extension on Windows with WSL
 
 # Easy installation script
-right click this link and select save link as:
+Right click this link and select save link as:
 https://raw.githubusercontent.com/rafradek/sigsegv-mvm/master/windows_install_wsl.bat
+
 Run the bat file and follow instructions printed in console
 
 # Manual installation
