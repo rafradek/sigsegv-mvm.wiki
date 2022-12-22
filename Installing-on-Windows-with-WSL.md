@@ -1,5 +1,11 @@
 # Installing Sigsegv extension on Windows with WSL
 
+# Easy installation script
+right click this link and select save link as:
+https://raw.githubusercontent.com/rafradek/sigsegv-mvm/master/windows_install_wsl.bat
+Run the bat file and follow instructions printed in console
+
+# Manual installation
 Based on guides: 
 https://docs.microsoft.com/en-us/windows/wsl/install-win10
 https://wiki.teamfortress.com/wiki/Linux_dedicated_server
